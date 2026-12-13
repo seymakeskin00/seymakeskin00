@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./kapak.svg" width="100%" alt="Şeyma Keskin · .NET · Backend">
-</p>
 
 <p align="center">
   <strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong><br>
