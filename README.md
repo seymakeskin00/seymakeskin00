@@ -31,7 +31,7 @@ C# · ASP.NET Core MVC · EF Core · PostgreSQL · PostGIS
 
 ## Projelerim
 
-- **Beyin MR görüntülerinin yapay zeka destekli 3B görüntüsü uygulaması** (Devam Ediyor)
+- **Derin öğrenme modeli ile beyin MR görüntülerinin 3B görüntülenmesi için web uygulaması** (Devam Ediyor)
 - **Futbol Okulu Web Sitesi** · C#, ASP.NET Core MVC, PostgreSQL
 - **Vatandaş Talep ve Şikâyet Sistemi** · C#, ASP.NET, PostgreSQL, PostGIS, Leaflet, GeoJSON
 - **[Restoran Rezervasyon Sistemi](https://github.com/seymakeskin00/restaurant-reservation-system)** · C#, ASP.NET, EF Core, SQL Server
