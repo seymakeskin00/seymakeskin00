@@ -4,11 +4,11 @@
 
 <p align="center">
   <strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong><br>
-  Beklenen mezuniyet · Haziran 2027
+  Mezuniyet · Haziran 2027
 </p>
 
 <p align="center">
-  Merhaba, ben Şeyma. C# ve .NET ile web uygulamalarının sunucu tarafını geliştiriyorum.
+  Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum.C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL ve API entegrasyonu konularıyla ilgileniyorum, özellikle arka uç geliştirme alanında deneyimliyim.
 </p>
 
 <p align="center">
