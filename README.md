@@ -1,32 +1,47 @@
-<p align="center"><img src="./kapak.svg" width="100%" alt="Şeyma Keskin · .NET · Backend · GIS"></p>
+<p align="center">
+  <img src="./kapak.svg" width="100%" alt="Şeyma Keskin · .NET · Backend">
+</p>
 
-<p align="center"><strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong></p>
+<p align="center">
+  <strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong><br>
+  Beklenen mezuniyet · Haziran 2027
+</p>
 
-<p align="center">Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum.</p>
+<p align="center">
+  Merhaba, ben Şeyma. C# ve .NET ile web uygulamalarının sunucu tarafını geliştiriyorum.
+</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/%C5%9Feyma-keskin"><img src="./linkedin.svg" alt="LinkedIn profilim" width="116"></a></p>
-
-## Deneyimim
-
-**MOSK Bilişim Teknolojileri** · .NET Backend Stajyeri · Temmuz – Ağustos 2026
-
-Üç web uygulamasının API’lerini ve veritabanı entegrasyonlarını geliştirdim. Hataları azaltmak için veri doğrulama kurallarını ve sorguları iyileştirdim.
-
-## Seçtiğim projeler
-
-- **Vatandaş Talep ve Şikâyet Sistemi** · Talepleri yönetmek için bir panel geliştirdim. PostGIS ile idari sınırları işledim ve Leaflet ile haritada gösterdim.
-- **[Restoran Rezervasyon Sistemi](https://github.com/seymakeskin00/restaurant-reservation-system)** · Kullanıcıların salon planından masa seçebildiği, kapasiteyi anlık kontrol eden bir sistem geliştirdim. Menüyle ilgili soruları yanıtlayan bir sohbet asistanı ekledim.
-- **Futbol Okulu** · ASP.NET Core MVC ve PostgreSQL ile güvenli giriş ve yönetim paneli içeren bir web sitesi geliştirip yayına aldım.
+<p align="center">
+  <a href="https://www.linkedin.com/in/%C5%9Feyma-keskin"><img src="./linkedin.svg" alt="LinkedIn profilim" width="116"></a>
+</p>
 
 ## Kullandığım teknolojiler
 
-**Backend**<br>
-<img src="./tech0.svg" alt="C#, .NET, ASP.NET Core MVC, EF Core, Swagger">
+**Backend ve API geliştirme**<br>
+<img src="./tech0.svg" alt="C#, .NET, ASP.NET Core MVC, Entity Framework Core, Swagger">
 
-**Veritabanı ve harita**<br>
+**Veritabanı ve coğrafi veri işleme**<br>
 <img src="./tech1.svg" alt="PostgreSQL, PostGIS, SQL Server, Leaflet, GeoJSON">
 
 **Diğer diller ve araçlar**<br>
 <img src="./tech2.svg" alt="Python, Java, Dart, Flutter, Firebase, Git">
+
+**Diğer teknik beceriler** · SQL, MongoDB, DBeaver, GitHub, Pandas, NumPy, CUDA
+
+## Staj deneyimim
+
+**MOSK Bilişim Teknolojileri** · .NET Backend Stajyeri · Temmuz – Ağustos 2026  
+C# · ASP.NET Core MVC · EF Core · PostgreSQL · PostGIS
+
+## Seçtiğim projeler
+
+- **Vatandaş Talep ve Şikâyet Sistemi** · C#, ASP.NET, PostgreSQL, PostGIS, Leaflet, GeoJSON
+- **Futbol Okulu Web Sitesi** · C#, ASP.NET Core MVC, PostgreSQL
+- **[Restoran Rezervasyon Sistemi](https://github.com/seymakeskin00/restaurant-reservation-system)** · C#, ASP.NET, EF Core, SQL Server
+- **Mobil Görev Takip Uygulaması** · Dart, Flutter, Firebase
+
+## Şu anda ilgilendiğim alanlar
+
+Yapay Zekâ Tabanlı Geliştirme · Yazılım Mimarisi · Makine Öğrenimi · Derin Öğrenme
 
 <img src="./rota.svg" width="100%" alt="">
