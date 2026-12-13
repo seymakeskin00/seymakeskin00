@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum.C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL ve API entegrasyonu konularıyla ilgileniyorum, özellikle arka uç geliştirme alanında deneyimliyim. Makine öğrenmesi ve derin öğrenme konularına meraklıyım ve bu konularda projeler yaparak kendimi geliştiriyorum.</p>
+  Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum. C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL ve API entegrasyonu konularıyla ilgileniyorum, özellikle arka uç geliştirme alanında deneyimliyim. Makine öğrenmesi ve derin öğrenme konularına meraklıyım ve bu konularda projeler yaparak kendimi geliştiriyorum.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/%C5%9Feyma-keskin"><img src="./linkedin.svg" alt="LinkedIn profilim" width="116"></a>
