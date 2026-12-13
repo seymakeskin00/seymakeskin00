@@ -1,4 +1,3 @@
-
 <p align="center">
   <strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong><br>
   Mezuniyet · Haziran 2027
@@ -40,5 +39,3 @@ C# · ASP.NET Core MVC · EF Core · PostgreSQL · PostGIS
 ## Şu anda ilgilendiğim alanlar
 
 Yapay Zekâ Tabanlı Geliştirme · Yazılım Mimarisi · Makine Öğrenimi · Derin Öğrenme
-
-<img src="./rota.svg" width="100%" alt="">
