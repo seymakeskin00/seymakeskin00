@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Mudanya Üniversitesi · Bilgisayar Mühendisliği 4. sınıf öğrencisi</strong></p>
 
-<p align="center">Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum.<br>Özellikle konum verilerini işleyip harita üzerinde göstermeyi seviyorum.</p>
+<p align="center">Merhaba, ben Şeyma. C# ve .NET ile web uygulamaları geliştiriyorum.</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/%C5%9Feyma-keskin"><img src="./linkedin.svg" alt="LinkedIn profilim" width="116"></a></p>
 
